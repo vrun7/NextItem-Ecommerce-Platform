@@ -1,0 +1,890 @@
+[
+  {
+  "title": "Essence Mascara Lash Princess",
+  "price": 9.99,
+  "rating": 2.56,
+  "category": "beauty",
+  "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+  "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting, lightweight and cruelty-free formula.",
+  "reviews": [
+    {
+      "rating": 3,
+      "comment": "Would not recommend!",
+      "reviewerName": "Eleanor Collins"
+    },
+    {
+      "rating": 4,
+      "comment": "Very satisfied!",
+      "reviewerName": "Lucas Gordon"
+    },
+    {
+      "rating": 5,
+      "comment": "Highly impressed!",
+      "reviewerName": "Eleanor Collins"
+    }
+  ],
+  "returnPolicy": "No return policy",
+  "minimumOrderQuantity": 48,
+  "meta": {
+    "createdAt": "2025-04-30T09:41:02.053Z",
+    "updatedAt": "2025-04-30T09:41:02.053Z",
+    "barcode": "5784719087687",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Eyeshadow Palette with Mirror",
+  "price": 19.99,
+  "rating": 2.86,
+  "category": "beauty",
+  "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+  "description": "This eyeshadow palette offers a versatile range of richly pigmented shades paired with a built-in mirror for convenient on-the-go makeup application.",
+  "reviews": [
+    {
+      "rating": 5,
+      "comment": "Great product!",
+      "reviewerName": "Savannah Gomez"
+    },
+    {
+      "rating": 4,
+      "comment": "Awesome product!",
+      "reviewerName": "Christian Perez"
+    },
+    {
+      "rating": 1,
+      "comment": "Poor quality!",
+      "reviewerName": "Nicholas Bailey"
+    }
+  ],
+  "returnPolicy": "7 days return policy",
+  "minimumOrderQuantity": 20,
+  "meta": {
+    "createdAt": "2025-04-30T09:41:02.053Z",
+    "updatedAt": "2025-04-30T09:41:02.053Z",
+    "barcode": "9170275171413",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Powder Canister",
+  "price": 14.99,
+  "rating": 4.64,
+  "category": "beauty",
+  "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+  "description": "A finely milled setting powder designed to set makeup, control shine, and provide a smooth matte finish without feeling heavy.",
+  "reviews": [
+    {
+      "rating": 4,
+      "comment": "Would buy again!",
+      "reviewerName": "Alexander Jones"
+    },
+    {
+      "rating": 5,
+      "comment": "Highly impressed!",
+      "reviewerName": "Elijah Cruz"
+    },
+    {
+      "rating": 1,
+      "comment": "Very dissatisfied!",
+      "reviewerName": "Avery Perez"
+    }
+  ],
+  "returnPolicy": "No return policy",
+  "minimumOrderQuantity": 22,
+  "meta": {
+    "createdAt": "2025-04-30T09:41:02.053Z",
+    "updatedAt": "2025-04-30T09:41:02.053Z",
+    "barcode": "8418883906837",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Red Lipstick",
+  "price": 12.99,
+  "rating": 4.36,
+  "category": "beauty",
+  "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+  "description": "A bold red lipstick with a smooth, creamy texture that provides long-lasting color and a stunning matte finish. Perfect for both everyday wear and special occasions.",
+  "reviews": [
+    { "rating": 4, "comment": "Beautiful shade!", "reviewerName": "Ava Mitchell" },
+    { "rating": 5, "comment": "My favorite lipstick!", "reviewerName": "Sophia Davis" },
+    { "rating": 3, "comment": "Good but transferable.", "reviewerName": "Chloe Johnson" }
+  ],
+  "returnPolicy": "7 days return policy",
+  "minimumOrderQuantity": 40,
+  "meta": {
+    "barcode": "9467746727219",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Red Nail Polish",
+  "price": 8.99,
+  "rating": 4.32,
+  "category": "beauty",
+  "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+  "description": "A glossy red nail polish that dries quickly and leaves a long-lasting, chip-resistant finish. Ideal for elegant and classic nail looks.",
+  "reviews": [
+    { "rating": 5, "comment": "Very glossy and smooth!", "reviewerName": "Emma Brown" },
+    { "rating": 4, "comment": "Nice color!", "reviewerName": "Lily Carter" },
+    { "rating": 2, "comment": "Chips sooner than expected.", "reviewerName": "Mia Wilson" }
+  ],
+  "returnPolicy": "No return policy",
+  "minimumOrderQuantity": 22,
+  "meta": {
+    "barcode": "4063010628104",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Calvin Klein CK One",
+  "price": 49.99,
+  "rating": 4.37,
+  "category": "fragrances",
+  "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+  "description": "A unisex fragrance by Calvin Klein with fresh citrusy notes blended with floral and musky undertones. Perfect for daily wear.",
+  "reviews": [
+    { "rating": 5, "comment": "Smells amazing!", "reviewerName": "Jacob Harris" },
+    { "rating": 4, "comment": "Long-lasting!", "reviewerName": "Noah Thompson" },
+    { "rating": 3, "comment": "A bit strong for me.", "reviewerName": "Ethan Walker" }
+  ],
+  "returnPolicy": "14 days return policy",
+  "minimumOrderQuantity": 10,
+  "meta": {
+    "barcode": "7896543212345",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Dior J'adore",
+  "price": 89.99,
+  "rating": 3.8,
+  "category": "fragrances",
+  "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+  "description": "A luxurious floral fragrance by Dior that blends jasmine, ylang-ylang, and rose to create a radiant and feminine scent.",
+  "reviews": [
+    { "rating": 5, "comment": "My signature fragrance!", "reviewerName": "Isabella Lee" },
+    { "rating": 4, "comment": "Very classy smell.", "reviewerName": "Harper White" },
+    { "rating": 2, "comment": "Too floral for me.", "reviewerName": "Sophia Bennett" }
+  ],
+  "returnPolicy": "7 days return policy",
+  "minimumOrderQuantity": 8,
+  "meta": {
+    "barcode": "8899774455661",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Dolce Shine Eau de",
+  "price": 69.99,
+  "rating": 3.96,
+  "category": "fragrances",
+  "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+  "description": "A youthful and refreshing fragrance with fruity and floral notes. Light, sweet, and perfect for casual daytime outings.",
+  "reviews": [
+    { "rating": 4, "comment": "Very fresh scent.", "reviewerName": "Zoe Clark" },
+    { "rating": 5, "comment": "Loved it!", "reviewerName": "Emily Lewis" },
+    { "rating": 3, "comment": "Too light for my taste.", "reviewerName": "Natalie Young" }
+  ],
+  "returnPolicy": "10 days return policy",
+  "minimumOrderQuantity": 12,
+  "meta": {
+    "barcode": "5566778899001",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Dolce Shine Eau de",
+  "price": 69.99,
+  "rating": 3.96,
+  "category": "fragrances",
+  "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+  "description": "A youthful and refreshing fragrance with fruity and floral notes. Light, sweet, and perfect for casual daytime outings.",
+  "reviews": [
+    { "rating": 4, "comment": "Very fresh scent.", "reviewerName": "Zoe Clark" },
+    { "rating": 5, "comment": "Loved it!", "reviewerName": "Emily Lewis" },
+    { "rating": 3, "comment": "Too light for my taste.", "reviewerName": "Natalie Young" }
+  ],
+  "returnPolicy": "10 days return policy",
+  "minimumOrderQuantity": 12,
+  "meta": {
+    "barcode": "5566778899001",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+{
+  "title": "Gucci Bloom Eau de",
+  "price": 79.99,
+  "rating": 2.74,
+  "category": "fragrances",
+  "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+  "description": "A floral, feminine fragrance with notes of jasmine, tuberose, and Rangoon creeper. Designed for modern and confident women.",
+  "reviews": [
+    { "rating": 3, "comment": "Nice, but not long lasting.", "reviewerName": "Ariana Lopez" },
+    { "rating": 2, "comment": "Too strong initially.", "reviewerName": "Stella King" },
+    { "rating": 4, "comment": "Smells lovely!", "reviewerName": "Violet Scott" }
+  ],
+  "returnPolicy": "No return policy",
+  "minimumOrderQuantity": 15,
+  "meta": {
+    "barcode": "6655443322110",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Gucci Bloom Eau de",
+  "price": 79.99,
+  "rating": 2.74,
+  "category": "fragrances",
+  "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+  "description": "A floral, feminine fragrance with notes of jasmine, tuberose, and Rangoon creeper. Designed for modern and confident women.",
+  "reviews": [
+    { "rating": 3, "comment": "Nice, but not long lasting.", "reviewerName": "Ariana Lopez" },
+    { "rating": 2, "comment": "Too strong initially.", "reviewerName": "Stella King" },
+    { "rating": 4, "comment": "Smells lovely!", "reviewerName": "Violet Scott" }
+  ],
+  "returnPolicy": "No return policy",
+  "minimumOrderQuantity": 15,
+  "meta": {
+    "barcode": "6655443322110",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Annibale Colombo Bed",
+  "price": 1899.99,
+  "rating": 4.77,
+  "category": "furniture",
+  "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+  "description": "A luxurious handcrafted bed designed with premium wood, combining elegance and comfort for a royal bedroom experience.",
+  "reviews": [
+    { "rating": 5, "comment": "Worth every penny!", "reviewerName": "Daniel Carter" },
+    { "rating": 5, "comment": "Premium quality and design.", "reviewerName": "Victoria Evans" },
+    { "rating": 4, "comment": "Beautiful finish!", "reviewerName": "James Walker" }
+  ],
+  "returnPolicy": "30 days return policy",
+  "minimumOrderQuantity": 1,
+  "meta": {
+    "barcode": "9911223344556",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Annibale Colombo Sofa",
+  "price": 2499.99,
+  "rating": 3.92,
+  "category": "furniture",
+  "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+  "description": "A premium Italian sofa designed with comfort and luxury in mind. Crafted using top-quality fabrics and solid wood.",
+  "reviews": [
+    { "rating": 4, "comment": "Very comfortable.", "reviewerName": "Henry Brooks" },
+    { "rating": 5, "comment": "Elegant and stylish.", "reviewerName": "Ava Turner" },
+    { "rating": 3, "comment": "Expected better cushion depth.", "reviewerName": "Owen Hughes" }
+  ],
+  "returnPolicy": "20 days return policy",
+  "minimumOrderQuantity": 1,
+  "meta": {
+    "barcode": "8855332211447",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Knoll Saarinen Executive Conference Chair",
+  "price": 499.99,
+  "rating": 4.88,
+  "category": "furniture",
+  "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+  "description": "An iconic executive chair designed by Eero Saarinen. Excellent lumbar support and perfect for workspaces and conference rooms.",
+  "reviews": [
+    { "rating": 5, "comment": "Super comfortable!", "reviewerName": "Evelyn Ramirez" },
+    { "rating": 5, "comment": "Stylish and ergonomic.", "reviewerName": "Scarlett Price" },
+    { "rating": 4, "comment": "Great but expensive.", "reviewerName": "Leo Hayes" }
+  ],
+  "returnPolicy": "25 days return policy",
+  "minimumOrderQuantity": 1,
+  "meta": {
+    "barcode": "3322114455667",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Wooden Bathroom Sink With Mirror",
+  "price": 799.99,
+  "rating": 3.59,
+  "category": "furniture",
+  "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
+  "description": "A premium bathroom sink crafted with natural wood and paired with a large stylish mirror. Durable and moisture-resistant.",
+  "reviews": [
+    { "rating": 4, "comment": "Looks beautiful!", "reviewerName": "Madison Hill" },
+    { "rating": 3, "comment": "Wood requires maintenance.", "reviewerName": "Nora Bailey" },
+    { "rating": 5, "comment": "Perfect for modern homes.", "reviewerName": "Logan Cooper" }
+  ],
+  "returnPolicy": "15 days return policy",
+  "minimumOrderQuantity": 1,
+  "meta": {
+    "barcode": "6655997744110",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Apple",
+  "price": 1.99,
+  "rating": 4.19,
+  "category": "groceries",
+  "image": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+  "description": "Fresh, crisp, and juicy apples perfect for healthy snacking. Packed with vitamins and antioxidants.",
+  "reviews": [
+    { "rating": 5, "comment": "Very fresh!", "reviewerName": "Chloe Brown" },
+    { "rating": 4, "comment": "Good quality.", "reviewerName": "Ella Morris" },
+    { "rating": 3, "comment": "A bit sour.", "reviewerName": "Levi Turner" }
+  ],
+  "returnPolicy": "No return policy on perishables",
+  "minimumOrderQuantity": 5,
+  "meta": {
+    "barcode": "8881112223334",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Beef Steak",
+  "price": 12.99,
+  "rating": 4.47,
+  "category": "groceries",
+  "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+  "description": "Premium fresh beef steak sourced from grass-fed cattle. Tender, juicy, and ideal for grilling or pan-searing.",
+  "reviews": [
+    { "rating": 5, "comment": "Amazing taste!", "reviewerName": "Evan Brooks" },
+    { "rating": 4, "comment": "Good cut.", "reviewerName": "Isaac Flores" },
+    { "rating": 3, "comment": "Could be fresher.", "reviewerName": "Zoey Hughes" }
+  ],
+  "returnPolicy": "No return policy on fresh meat",
+  "minimumOrderQuantity": 2,
+  "meta": {
+    "barcode": "5554443332211",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Cat Food",
+  "price": 8.99,
+  "rating": 3.13,
+  "category": "groceries",
+  "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
+  "description": "Nutritious cat food made with real meat and essential vitamins to keep your pet healthy and active.",
+  "reviews": [
+    { "rating": 4, "comment": "My cat loved it!", "reviewerName": "Olivia Foster" },
+    { "rating": 2, "comment": "Cat didn't like the smell.", "reviewerName": "Jack Simmons" },
+    { "rating": 3, "comment": "Average quality.", "reviewerName": "Aria Reed" }
+  ],
+  "returnPolicy": "No return after opening",
+  "minimumOrderQuantity": 3,
+  "meta": {
+    "barcode": "1122334455667",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Chicken Meat",
+  "price": 9.99,
+  "rating": 3.19,
+  "category": "groceries",
+  "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
+  "description": "Fresh chicken meat cleaned and cut, perfect for curries, grilling, and daily cooking.",
+  "reviews": [
+    { "rating": 4, "comment": "Good quality.", "reviewerName": "Harper Diaz" },
+    { "rating": 3, "comment": "Bones were more than expected.", "reviewerName": "Avery Evans" },
+    { "rating": 5, "comment": "Very fresh!", "reviewerName": "Charlie Scott" }
+  ],
+  "returnPolicy": "No return on meat products",
+  "minimumOrderQuantity": 2,
+  "meta": {
+    "barcode": "2211334455778",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+}
+,{
+  "title": "Cooking Oil",
+  "price": 4.99,
+  "rating": 4.8,
+  "category": "groceries",
+  "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp",
+  "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+  "description": "Pure, refined cooking oil ideal for frying and everyday cooking. Light, healthy, and rich in Omega-3.",
+  "reviews": [
+    { "rating": 5, "comment": "Perfect for cooking!", "reviewerName": "Penelope Morris" },
+    { "rating": 4, "comment": "Good but pricey.", "reviewerName": "Mason Lopez" },
+    { "rating": 5, "comment": "Very clean oil.", "reviewerName": "Eleanor Gray" }
+  ],
+  "returnPolicy": "No return on opened bottles",
+  "minimumOrderQuantity": 1,
+  "meta": {
+    "barcode": "9988002211445",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  }
+},
+ {
+    "title": "Wireless Bluetooth Headphones",
+    "price": 49.99,
+    "rating": 4.5,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1518449037990-5a8d6d79f1a9",
+    "images": [
+      "https://images.unsplash.com/photo-1518449037990-5a8d6d79f1a9"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1518449037990-5a8d6d79f1a9",
+    "description": "Wireless over-ear headphones with noise isolation and fast charging support.",
+    "reviews": [
+      { "rating": 5, "comment": "Amazing sound!", "reviewerName": "Arjun Mehta" },
+      { "rating": 4, "comment": "Very comfortable.", "reviewerName": "Riya Sood" }
+    ],
+    "returnPolicy": "7-day return",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-04-26T10:10:00.000Z",
+      "updatedAt": "2025-04-26T10:10:00.000Z",
+      "barcode": "5698234789123",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Smart LED TV 42-inch",
+    "price": 32999,
+    "rating": 4.7,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1615210230840-69c07c13b4d1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "images": [
+      "https://images.unsplash.com/photo-1615210230840-69c07c13b4d1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1615210230840-69c07c13b4d1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "42-inch full HD smart LED TV with built-in apps and high contrast display.",
+    "reviews": [
+      { "rating": 5, "comment": "Value for money!", "reviewerName": "Tanish Sharma" },
+      { "rating": 4, "comment": "Picture quality is good.", "reviewerName": "Kavya Anand" }
+    ],
+    "returnPolicy": "10-day replacement",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-03-12T11:20:00.000Z",
+      "updatedAt": "2025-03-12T11:20:00.000Z",
+      "barcode": "4598234768912",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Wooden Office Desk",
+    "price": 5999,
+    "rating": 4.2,
+    "category": "furniture",
+    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+    "images": [
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+    "description": "Durable engineered wood office desk with storage compartments.",
+    "reviews": [
+      { "rating": 4, "comment": "Strong material.", "reviewerName": "Mehul Rao" },
+      { "rating": 5, "comment": "Perfect size!", "reviewerName": "Ritika Patel" }
+    ],
+    "returnPolicy": "15-day return",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-03-15T09:30:00.000Z",
+      "updatedAt": "2025-03-15T09:30:00.000Z",
+      "barcode": "6738291045782",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Natural Almonds 1kg",
+    "price": 799,
+    "rating": 4.9,
+    "category": "groceries",
+    "image": "https://images.unsplash.com/photo-1587049352847-5d66c0d3c9a0",
+    "images": [
+      "https://images.unsplash.com/photo-1587049352847-5d66c0d3c9a0"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587049352847-5d66c0d3c9a0",
+    "description": "High-quality natural almonds sourced from organic farms.",
+    "reviews": [
+      { "rating": 5, "comment": "Very fresh!", "reviewerName": "Srishti Verma" },
+      { "rating": 5, "comment": "Good packaging.", "reviewerName": "Aayush Jain" }
+    ],
+    "returnPolicy": "No returns on grocery",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-01-21T14:00:00.000Z",
+      "updatedAt": "2025-01-21T14:00:00.000Z",
+      "barcode": "1234567890123",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Herbal Face Wash 150ml",
+    "price": 149,
+    "rating": 4.1,
+    "category": "beauty",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348",
+    "images": [
+      "https://images.unsplash.com/photo-1596462502278-27bfdc403348"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1596462502278-27bfdc403348",
+    "description": "Gentle herbal face wash with aloe and neem extracts.",
+    "reviews": [
+      { "rating": 4, "comment": "Feels refreshing!", "reviewerName": "Harshika Menon" }
+    ],
+    "returnPolicy": "7-day return (unused)",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-02-11T08:00:00.000Z",
+      "updatedAt": "2025-02-11T08:00:00.000Z",
+      "barcode": "9983214567891",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Laptop Stand Adjustable",
+    "price": 899,
+    "rating": 4.3,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "description": "Aluminum adjustable laptop stand for better posture.",
+    "reviews": [
+      { "rating": 4, "comment": "Very sturdy.", "reviewerName": "Arnav Joshi" }
+    ],
+    "returnPolicy": "10-day return",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-03-18T09:50:00.000Z",
+      "updatedAt": "2025-03-18T09:50:00.000Z",
+      "barcode": "7654321987654",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Ultra Soft Sofa 3-Seater",
+    "price": 22999,
+    "rating": 4.6,
+    "category": "furniture",
+    "image": "https://images.unsplash.com/photo-1586105251261-72a756497a12",
+    "images": [
+      "https://images.unsplash.com/photo-1586105251261-72a756497a12"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1586105251261-72a756497a12",
+    "description": "Premium cushioned 3-seater sofa with comfortable fabric.",
+    "reviews": [
+      { "rating": 5, "comment": "Looks premium!", "reviewerName": "Devika Shah" }
+    ],
+    "returnPolicy": "10-day replacement",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-05-01T12:00:00.000Z",
+      "updatedAt": "2025-05-01T12:00:00.000Z",
+      "barcode": "5678912345678",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+   {
+    "title": "Premium Cotton Bedsheet Set",
+    "price": 1299,
+    "rating": 4.4,
+    "category": "furniture",
+    "image": "https://images.unsplash.com/photo-1606811841689-23d1282a8b1a",
+    "images": [
+      "https://images.unsplash.com/photo-1606811841689-23d1282a8b1a"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1606811841689-23d1282a8b1a",
+    "description": "Soft cotton bedsheet set with 2 pillow covers and premium stitching.",
+    "reviews": [
+      { "rating": 5, "comment": "Very smooth fabric!", "reviewerName": "Anvi Jain" }
+    ],
+    "returnPolicy": "7-day return",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-04-11T08:30:00.000Z",
+      "updatedAt": "2025-04-11T08:30:00.000Z",
+      "barcode": "9812345678901",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Granola Bars Pack of 6",
+    "price": 199,
+    "rating": 4.3,
+    "category": "groceries",
+    "image": "https://images.unsplash.com/photo-1603775020644-eb8decd79994",
+    "images": [
+      "https://images.unsplash.com/photo-1603775020644-eb8decd79994"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1603775020644-eb8decd79994",
+    "description": "Healthy granola bars made with nuts, seeds and honey.",
+    "reviews": [
+      { "rating": 5, "comment": "Great snack!", "reviewerName": "Raghav Singh" }
+    ],
+    "returnPolicy": "No returns on food",
+    "minimumOrderQuantity": 2,
+    "meta": {
+      "createdAt": "2025-02-09T09:10:00.000Z",
+      "updatedAt": "2025-02-09T09:10:00.000Z",
+      "barcode": "8765432198765",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Vitamin C Face Serum",
+    "price": 349,
+    "rating": 4.6,
+    "category": "beauty",
+    "image": "https://images.unsplash.com/photo-1648712787778-1a521521bd1c?q=80&w=816&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "images": [
+      "https://images.unsplash.com/photo-1648712787778-1a521521bd1c?q=80&w=816&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1648712787778-1a521521bd1c?q=80&w=816&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Brightening vitamin C serum with antioxidants.",
+    "reviews": [
+      { "rating": 5, "comment": "Loved it!", "reviewerName": "Aditi Kapoor" }
+    ],
+    "returnPolicy": "7-day return (unused)",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-02-01T07:10:00.000Z",
+      "updatedAt": "2025-02-01T07:10:00.000Z",
+      "barcode": "2345678901234",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Wireless Keyboard Combo",
+    "price": 1499,
+    "rating": 4.4,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "description": "Wireless keyboard and mouse combo with silent keys.",
+    "reviews": [
+      { "rating": 4, "comment": "Smooth typing.", "reviewerName": "Rohan Arora" }
+    ],
+    "returnPolicy": "10-day return",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-03-28T06:20:00.000Z",
+      "updatedAt": "2025-03-28T06:20:00.000Z",
+      "barcode": "3456789012345",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Solid Wood Coffee Table",
+    "price": 4999,
+    "rating": 4.6,
+    "category": "furniture",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "description": "Modern coffee table made from premium solid wood.",
+    "reviews": [
+      { "rating": 5, "comment": "Sturdy and stylish!", "reviewerName": "Sanya Grover" }
+    ],
+    "returnPolicy": "15-day return",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-03-10T07:00:00.000Z",
+      "updatedAt": "2025-03-10T07:00:00.000Z",
+      "barcode": "4567890123456",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Organic Honey 500g",
+    "price": 299,
+    "rating": 4.8,
+    "category": "groceries",
+    "image": "https://images.unsplash.com/photo-1691480208637-6ed63aac6694?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "images": [
+      "https://images.unsplash.com/photo-1691480208637-6ed63aac6694?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1691480208637-6ed63aac6694?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Pure organic honey with no added sugar or preservatives.",
+    "reviews": [
+      { "rating": 5, "comment": "Absolutely pure!", "reviewerName": "Kabir Rana" }
+    ],
+    "returnPolicy": "No returns",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-01-11T06:00:00.000Z",
+      "updatedAt": "2025-01-11T06:00:00.000Z",
+      "barcode": "5678901234567",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Lipstick Matte Finish",
+    "price": 249,
+    "rating": 4.5,
+    "category": "beauty",
+    "image": "https://images.unsplash.com/photo-1581091015024-3d0a52e4a3ba",
+    "images": [
+      "https://images.unsplash.com/photo-1581091015024-3d0a52e4a3ba"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1581091015024-3d0a52e4a3ba",
+    "description": "Long-lasting matte finish lipstick in various shades.",
+    "reviews": [
+      { "rating": 5, "comment": "Gorgeous color!", "reviewerName": "Nisha Bhandari" }
+    ],
+    "returnPolicy": "7-day return (unused)",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-04-01T08:00:00.000Z",
+      "updatedAt": "2025-04-01T08:00:00.000Z",
+      "barcode": "6789012345678",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Gaming Mouse RGB",
+    "price": 999,
+    "rating": 4.4,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1627745214193-2bcefc681524?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "images": [
+      "https://images.unsplash.com/photo-1627745214193-2bcefc681524?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1627745214193-2bcefc681524?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "RGB gaming mouse with adjustable DPI and ergonomic grip.",
+    "reviews": [
+      { "rating": 5, "comment": "Perfect for gaming!", "reviewerName": "Vihan Gupta" }
+    ],
+    "returnPolicy": "10-day return",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-03-22T09:00:00.000Z",
+      "updatedAt": "2025-03-22T09:00:00.000Z",
+      "barcode": "7890123456789",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  },
+
+  {
+    "title": "Wooden Bookshelf 5-tier",
+    "price": 7999,
+    "rating": 4.7,
+    "category": "furniture",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc",
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc",
+    "description": "Modern 5-tier bookshelf with high-quality wood finish.",
+    "reviews": [
+      { "rating": 5, "comment": "Looks elegant!", "reviewerName": "Ananya Rao" }
+    ],
+    "returnPolicy": "15-day replacement",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-02-14T09:00:00.000Z",
+      "updatedAt": "2025-02-14T09:00:00.000Z",
+      "barcode": "8901234567890",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    }
+  }
+]
